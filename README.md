@@ -102,4 +102,4 @@ For an additional read-only check of the installed game, run `.\dist\Tests.exe -
 
 ---
 
-Unofficial project unaffiliated with id Software or Bethesda. The EXE includes interface artwork from NeuralUpscale2x v1.0. No DOOM Eternal game archives are included. The startup video option follows [Big Boss’s Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).
+Unofficial project unaffiliated with id Software or Bethesda. No DOOM Eternal game archives are included. The startup video option follows [Big Boss’s Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).

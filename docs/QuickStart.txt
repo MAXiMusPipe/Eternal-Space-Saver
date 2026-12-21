@@ -41,7 +41,7 @@ ENGLISH
     to finish checking the whole game and downloading files. Reopen the app.
 
 ------------------------------------------------------------------------
-Unofficial fan project. Interface artwork from NeuralUpscale2x v1.0.
+Unofficial fan project.
 No DOOM Eternal game archives are included.
 
 ========================================================================

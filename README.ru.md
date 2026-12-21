@@ -102,4 +102,4 @@ pwsh -NoProfile -File .\build.ps1 -Tests
 
 ---
 
-Неофициальный проект, не связан с id Software или Bethesda. Элементы интерфейса взяты из NeuralUpscale2x v1.0 и встроены в EXE. Игровые архивы в комплект не входят. Способ удаления заставки описан в [руководстве Big Boss в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).
+Неофициальный проект, не связан с id Software или Bethesda. Игровые архивы в комплект не входят. Способ удаления заставки описан в [руководстве Big Boss в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).
