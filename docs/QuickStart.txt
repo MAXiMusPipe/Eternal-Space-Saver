@@ -1,0 +1,82 @@
+﻿ETERNAL SPACE SAVER   /   1.0 beta.5                              RU • EN
+DOOM Eternal   ·   Steam Build 25216728   ·   Windows x64
+.NET Framework 4.8+
+https://github.com/MAXiMusPipe/Eternal-Space-Saver
+https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip
+========================================================================
+
+РУССКИЙ
+
+⚠️  Резервных копий нет. Возможны потеря деталей и сбои подгрузки.
+    Steam может скачать десятки ГБ и перезаписать другие моды.
+
+🚀 Готовый EXE
+   Распакуй ZIP для Windows x64. Установка и Python не нужны.
+   Если EXE уже есть, переходи к шагу 1.
+
+🛠 Сборка из Git
+   Нужны Git, PowerShell 7 и .NET SDK 8+. Выполни в PowerShell
+
+   git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+   Set-Location .\EternalSpaceSaver
+   pwsh -NoProfile -File .\build.ps1
+
+   EXE появится в dist.
+
+🎮 Первый запуск
+1. Закрой игру и лаунчер. Дождись завершения загрузок игры в Steam.
+2. Запусти EternalSpaceSaver.exe. Проверь путь. При необходимости нажми
+   «Найти игру» и выбери DOOMEternalx64vk.exe. Язык меняется через RU / EN.
+3. Выбери 2048 для большей детализации или 1024 для максимальной экономии.
+   Чтобы убрать только логотипы, нажми на активный лимит ещё раз,
+   затем нажми «Убрать». Сюжетные ролики останутся.
+4. Сверь прогноз и свободное место на диске игры. Нажми «Проверить».
+   Проверка только читает файлы. Дождись успешного результата.
+5. Нажми «Оптимизировать» и подтверди. Не запускай и не обновляй игру
+   до завершения. При остановке уже обработанные файлы сохранятся.
+6. Проверь меню, оружие и знакомый уровень.
+
+↩️  Для возврата оригиналов или перехода с 1024 на 2048 закрой игру
+    и лаунчер. Нажми «Восстановить через Steam», подтверди и дождись
+    завершения проверки всей игры и загрузок. Открой утилиту заново.
+
+========================================================================
+
+ENGLISH
+
+⚠️  No backups are kept. You may lose detail or see streaming issues.
+    Steam may download tens of GB and overwrite other mods.
+
+🚀 Prebuilt EXE
+   Extract the Windows x64 ZIP. No installation or Python required.
+   If you already have the EXE, skip to step 1.
+
+🛠 Build from Git
+   Install Git, PowerShell 7 and .NET SDK 8+. Run in PowerShell
+
+   git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+   Set-Location .\EternalSpaceSaver
+   pwsh -NoProfile -File .\build.ps1
+
+   Find the EXE in dist.
+
+🎮 First run
+1. Close the game and launcher. Wait for Steam to finish game downloads.
+2. Run EternalSpaceSaver.exe. Check the path. If needed, click Find game
+   and select DOOMEternalx64vk.exe. Use RU / EN to switch languages.
+3. Choose 2048 for more detail or 1024 for maximum savings.
+   To remove only the startup logos, click the active preset again,
+   then click Remove. Story videos stay intact.
+4. Review the estimate and free space on the game drive. Click Verify.
+   This check is read-only. Wait for it to pass.
+5. Click Optimize and confirm. Keep the game closed and avoid updates
+   until processing finishes. Stopping keeps completed changes.
+6. Check the menus, weapons and a familiar level.
+
+↩️  To restore the originals or switch from 1024 to 2048, close the game
+    and launcher. Click Restore via Steam and confirm. Wait for Steam
+    to finish checking the whole game and downloading files. Reopen the app.
+
+------------------------------------------------------------------------
+Unofficial fan project. Interface artwork from NeuralUpscale2x v1.0.
+No DOOM Eternal game archives are included.
