@@ -1,80 +1,80 @@
 ![Eternal Space Saver · 1.0 beta.5 · Windows x64 · Steam](docs/header.svg)
 
-**Русский** · [English](README.en.md)　|　[Готовый EXE](#exe) · [Выбор режима](#modes) · [Восстановление](#restore) · [Сборка из Git](#build)
+**English** · [Русский](README.ru.md)　|　[Prebuilt EXE](#exe) · [Presets](#modes) · [Restore](#restore) · [Build from Git](#build)
 
 # Eternal Space Saver
 
-[**⬇️ Скачать ZIP для Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip) · [Страница выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.5)
+[**⬇️ Download ZIP for Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip) · [Release notes](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.5)
 
-Освободи место на диске, сохранив кампанию DOOM Eternal и оба дополнения. Утилита показывает, сколько места можно выиграть за счёт детализации текстур. Заставку с логотипами можно убрать отдельно.
+Free up disk space while keeping the DOOM Eternal campaign and both expansions. Preview how much space you can save by reducing texture detail. You can also remove the startup logos independently.
 
-**1.0 beta.5** поддерживает Steam Build ID `25216728` на Windows x64. Для запуска нужен .NET Framework 4.8 или новее. Другие сборки игры и магазины пока не поддерживаются.
+**1.0 beta.5** supports Steam Build ID `25216728` on Windows x64. The app requires .NET Framework 4.8 or later. Other game builds and storefronts are currently unsupported.
 
 > [!WARNING]
-> **Утилита меняет файлы игры без резервных копий.** Возможны потеря деталей и ошибки подгрузки текстур. Для восстановления Steam может скачать десятки гигабайт и перезаписать другие моды.
+> **The app modifies game files without keeping backups.** You may see less detail or encounter texture streaming issues. Restoring the originals through Steam may download tens of GB and overwrite other mods.
 
-![Окно программы с расчётом размера игры для режима 1024](docs/preview.png)
+![Eternal Space Saver showing estimated savings for the 1024 preset](docs/preview-en.png)
 
-*На скриншоте показаны тестовые данные.*
+*The screenshot uses sample data.*
 
 <a id="exe"></a>
-## 🚀 Запуск готового EXE
+## 🚀 Run the prebuilt EXE
 
-1. Скачай [EternalSpaceSaver-1.0-beta.5-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip). Архив **Source code** предназначен для [самостоятельной сборки](#build).
-2. Распакуй ZIP в отдельную папку. Закрой DOOM Eternal и лаунчер. Дождись завершения загрузок игры в Steam.
-3. Запусти `EternalSpaceSaver.exe`. Устанавливать программу, Python или .NET SDK не нужно. Язык переключается кнопкой **RU / EN**.
-4. Проверь путь вверху окна. Если игра не нашлась, нажми **«Найти игру»** и выбери `DOOMEternalx64vk.exe` в папке игры.
-5. Выбери [режим](#modes). Сверху увидишь прогноз экономии, снизу — сколько свободного места временно понадобится **на диске с игрой**.
-6. Нажми **«Проверить»** и дождись успешной сверки SHA-256. Затем нажми **«Оптимизировать»** и подтверди изменения. До завершения не запускай и не обновляй игру.
-7. Проверь результат в меню и на знакомом уровне. Потерю деталей легче заметить на крупных иллюстрациях, оружии и поверхностях вблизи.
+1. Download [EternalSpaceSaver-1.0-beta.5-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip). The **Source code** archive is for [building the app yourself](#build).
+2. Extract the ZIP into its own folder. Close DOOM Eternal and its launcher. Wait for Steam to finish any downloads for the game.
+3. Run `EternalSpaceSaver.exe`. No installation, Python or .NET SDK is required. Use **RU / EN** to switch languages.
+4. Check the path at the top of the window. If detection fails, click **Find game** and select `DOOMEternalx64vk.exe` in the game folder.
+5. Choose a [preset](#modes). The top of the window shows estimated savings. Check the bottom for the temporary free space required **on the drive containing the game**.
+6. Click **Verify** and wait for the SHA-256 checks to pass. Click **Optimize** and confirm. Keep the game closed and avoid updates until processing finishes.
+7. Check the menus and play a familiar level. Look at large illustrations, weapons and nearby surfaces to see how much detail has changed.
 
 <a id="modes"></a>
-## 🎛️ Что выбрать
+## 🎛️ Choose a preset
 
-| Цель | Действие |
+| Goal | What to select |
 | :--- | :--- |
-| Сохранить больше мелких деталей | Выбери **2048 px** в разделе «Сжатие текстур». |
-| Освободить максимум места | Оставь **1024 px**. Этот режим выбран при запуске. |
-| Пропустить логотипы перед меню | Нажми **«Убрать»** в разделе «Заставка при запуске». Сюжетные ролики останутся. |
-| Убрать только заставку | Нажми на активный лимит ещё раз, чтобы снять выбор, затем нажми **«Убрать»**. |
+| Keep more fine detail | Choose **2048 px** under **Texture compression**. |
+| Save the most space | Leave **1024 px** selected. This is the default. |
+| Skip the logos before the menu | Click **Remove** under **Startup video**. Story videos stay intact. |
+| Remove only the startup video | Click the active texture preset again to deselect it, then click **Remove**. |
 
-Лимит относится к длинной стороне текстур, выбранных для обработки. Программа удаляет из архивов уровни детализации выше лимита. Разрешение экрана и настройки графики остаются прежними. Повторное нажатие отменяет выбор до обработки. Для перехода с **1024 на 2048** сначала [верни оригиналы](#restore).
+The limit applies to the longer edge of affected textures. The app removes levels of detail above that limit from the archives. Screen resolution and graphics settings stay the same. Click an option again to deselect it before processing. To go from **1024 back to 2048**, [restore the originals](#restore) first.
 
-### 📊 Сколько места можно освободить
+### 📊 Example savings
 
-На тестовой установке удалось освободить **30,21 ГБ** с лимитом 1024 и без заставки.
+The test installation saved **30.21 GB** with the 1024 preset and the startup video removed.
 
-| Этап | Размер папки игры |
+| Stage | Game folder size |
 | :--- | ---: |
-| Исходная установка | 89,52 ГБ |
-| После обработки 25 архивов с лимитом 1024 | 59,33 ГБ |
-| После удаления `Boot_Sequence.bk2` | **59,31 ГБ** |
+| Original installation | 89.52 GB |
+| After processing 25 archives at 1024 | 59.33 GB |
+| After removing `Boot_Sequence.bk2` | **59.31 GB** |
 
-Замеры получены на тестовой установке при поэтапной обработке до выпуска EXE. Приложение сверило все 25 готовых архивов. Полный запуск EXE на чистой установке, прохождение всех уровней и оба дополнения целиком пока не проверены. Для своей установки ориентируйся на расчёт в окне.
+These measurements come from a staged test before the EXE was released. The app verified all 25 resulting archives. A full EXE run on a clean installation and a playthrough of every level and expansion remain untested. Check the estimate in the app for your installation.
 
 <a id="restore"></a>
-## ↩️ Как вернуть исходные файлы
+## ↩️ Restore the original files
 
-**«Проверить»** в утилите только сверяет файлы по SHA-256. При выбранном лимите проверяются архивы из профиля, а при наличии заставки — и сам ролик. Если снять лимит, проверка пропустит архивы.
+**Verify** runs a read-only SHA-256 check. With a texture preset selected, it checks the archives listed in the profile. It also checks the startup video if present. Deselecting the texture preset skips the archives.
 
-**«Восстановить через Steam»** запускает проверку всей игры. Закрой игру и лаунчер, нажми кнопку и подтверди действие. Дождись окончания загрузок в Steam, затем снова открой утилиту. Вручную проверку можно запустить через **Свойства → Установленные файлы → Проверить целостность файлов игры**.
+**Restore via Steam** asks Steam to verify the entire game. Close the game and launcher, click the button and confirm. Wait for Steam to finish downloading, then reopen the app. You can also start the check in Steam under **Properties → Installed Files → Verify integrity of game files**.
 
 <details>
-<summary><strong>🧰 Если что-то пошло не так</strong></summary>
+<summary><strong>🧰 Troubleshooting</strong></summary>
 
-- **«Ждём Steam».** Проверь раздел «Загрузки». Когда Steam закончит работу с файлами игры, расчёт обновится автоматически.
-- **После обработки освободится 0 МиБ.** Прогноз показывает дополнительную экономию. При выбранном лимите посмотри строку с уже сэкономленным местом и нажми «Проверить».
-- **Не хватает места.** Утилита создаёт временную копию одного архива за раз. Освободи указанное внизу окна место на диске игры.
-- **Обработка остановлена.** Уже заменённые архивы сохраняются. Открой приложение заново, выбери тот же лимит и проверь файлы перед продолжением.
-- **Отличается версия или SHA-256.** Проверь папку игры и Build ID. Для другой сборки нужен новый профиль. Сверке могут помешать моды. Для распознавания режима 2048 сохрани записи в `%LOCALAPPDATA%\EternalSpaceSaver`.
-- **Пропадают текстуры или игра вылетает.** Восстанови оригиналы через Steam. Если решишь попробовать снова, начни с 2048.
+- **Waiting for Steam.** Check Downloads in Steam. The estimate refreshes automatically when Steam finishes working on the game.
+- **The estimate shows 0 Mb after processing.** The estimate shows additional savings. Select a preset, check how much the textures have already saved and click **Verify**.
+- **Low disk space.** The app creates a temporary file for one archive at a time. Free up the amount shown at the bottom of the window on the game drive.
+- **Processing stopped.** Completed changes stay on disk. Reopen the app, select the same preset and verify the files before continuing.
+- **Build or SHA-256 mismatch.** Check the game folder and Build ID. A different build needs a matching profile. Other mods can affect verification. Keep the records in `%LOCALAPPDATA%\EternalSpaceSaver` so the app can recognize 2048 archives.
+- **Missing textures or crashes.** Restore the originals via Steam. If you try again, start with 2048.
 
 </details>
 
 <a id="build"></a>
-## 🛠️ Сборка из Git
+## 🛠️ Build from Git
 
-Понадобятся Windows x64, Git, PowerShell 7, .NET SDK 8 или новее и .NET Framework 4.8. В PowerShell выполни команды ниже. Они скачивают [исходники выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) по тегу v1.0.0-beta.5. Ветка main может содержать более свежие изменения.
+You need Windows x64, Git, PowerShell 7, .NET SDK 8 or later and .NET Framework 4.8. Run the following commands in PowerShell to build the [release source](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) at tag v1.0.0-beta.5. The main branch may contain newer changes.
 
 ```powershell
 git -c core.autocrlf=false clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
@@ -82,24 +82,24 @@ Set-Location .\EternalSpaceSaver
 pwsh -NoProfile -File .\build.ps1
 ```
 
-Готовый файл — `dist\EternalSpaceSaver.exe`. Дальше следуй [инструкции с шага 2](#exe), пропустив распаковку.
+The output is `dist\EternalSpaceSaver.exe`. Continue from [step 2](#exe), skipping extraction.
 
 <details>
-<summary><strong>🧪 Тесты для разработчиков</strong></summary>
+<summary><strong>🧪 Developer tests</strong></summary>
 
-Собери и запусти тесты на искусственных архивах.
+Build and run the tests against synthetic archives.
 
 ```powershell
 pwsh -NoProfile -File .\build.ps1 -Tests
 .\dist\Tests.exe
 ```
 
-Для дополнительной сверки установленной игры в режиме чтения выполни `.\dist\Tests.exe --audit`.
+For an additional read-only check of the installed game, run `.\dist\Tests.exe --audit`.
 
 </details>
 
-[Как работает обработка](docs/PROCESS.md) · [Исходники](app/) · [Профиль](app/profile.txt) · [Памятка RU / EN](docs/QuickStart.txt)
+[How processing works](docs/PROCESS.md) · [Source code](app/) · [Profile](app/profile.txt) · [Quick start EN / RU](docs/QuickStart.txt)
 
 ---
 
-Неофициальный проект, не связан с id Software или Bethesda. Элементы интерфейса взяты из NeuralUpscale2x v1.0 и встроены в EXE. Игровые архивы в комплект не входят. Способ удаления заставки описан в [руководстве Big Boss в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).
+Unofficial project unaffiliated with id Software or Bethesda. The EXE includes interface artwork from NeuralUpscale2x v1.0. No DOOM Eternal game archives are included. The startup video option follows [Big Boss’s Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3545220530).
