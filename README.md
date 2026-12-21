@@ -8,6 +8,8 @@
 
 Free up disk space while keeping the DOOM Eternal campaign and both expansions. Preview how much space you can save by reducing texture detail. You can also remove the startup logos independently.
 
+*Developed by MAXiMusPipe with AI assistance from OpenAI Codex.*
+
 **1.0 beta.5** supports Steam Build ID `25216728` on Windows x64. The app requires .NET Framework 4.8 or later. Other game builds and storefronts are currently unsupported.
 
 > [!WARNING]
