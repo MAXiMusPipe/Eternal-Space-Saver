@@ -77,7 +77,7 @@
 Понадобятся Windows x64, Git, PowerShell 7, .NET SDK 8 или новее и .NET Framework 4.8. В PowerShell выполни команды ниже. Они скачивают [исходники выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) по тегу v1.0.0-beta.5. Ветка main может содержать более свежие изменения.
 
 ```powershell
-git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+git -c core.autocrlf=false clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
 Set-Location .\EternalSpaceSaver
 pwsh -NoProfile -File .\build.ps1
 ```

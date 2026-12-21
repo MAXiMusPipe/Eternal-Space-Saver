@@ -77,7 +77,7 @@ These measurements come from a staged test before the EXE was released. The app 
 You need Windows x64, Git, PowerShell 7, .NET SDK 8 or later and .NET Framework 4.8. Run the following commands in PowerShell to build the [release source](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) at tag v1.0.0-beta.5. The main branch may contain newer changes.
 
 ```powershell
-git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+git -c core.autocrlf=false clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
 Set-Location .\EternalSpaceSaver
 pwsh -NoProfile -File .\build.ps1
 ```
