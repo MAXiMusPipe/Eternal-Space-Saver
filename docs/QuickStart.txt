@@ -1,8 +1,8 @@
-ETERNAL SPACE SAVER   /   1.0 beta.5                              EN • RU
+ETERNAL SPACE SAVER   /   1.0 beta.6                              EN • RU
 DOOM Eternal   ·   Steam Build 25216728   ·   Windows x64
 .NET Framework 4.8+
 https://github.com/MAXiMusPipe/Eternal-Space-Saver
-https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip
+https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.6/EternalSpaceSaver-1.0-beta.6-win-x64.zip
 ========================================================================
 
 ENGLISH
@@ -17,7 +17,7 @@ ENGLISH
 🛠 Build from Git
    Install Git, PowerShell 7 and .NET SDK 8+. Run in PowerShell
 
-   git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+   git -c core.autocrlf=false clone --branch v1.0.0-beta.6 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
    Set-Location .\EternalSpaceSaver
    pwsh -NoProfile -File .\build.ps1
 
@@ -27,6 +27,7 @@ ENGLISH
 1. Close the game and launcher. Wait for Steam to finish game downloads.
 2. Run EternalSpaceSaver.exe. Check the path. If needed, click Find game
    and select DOOMEternalx64vk.exe. Use RU / EN to switch languages.
+   The GitHub button opens the project repository in your default browser.
 3. Choose 2048 for more detail or 1024 for maximum savings.
    To remove only the startup logos, click the active preset again,
    then click Remove. Story videos stay intact.
@@ -58,7 +59,7 @@ No DOOM Eternal game archives are included.
 🛠 Сборка из Git
    Нужны Git, PowerShell 7 и .NET SDK 8+. Выполни в PowerShell
 
-   git clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+   git -c core.autocrlf=false clone --branch v1.0.0-beta.6 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
    Set-Location .\EternalSpaceSaver
    pwsh -NoProfile -File .\build.ps1
 
@@ -68,6 +69,7 @@ No DOOM Eternal game archives are included.
 1. Закрой игру и лаунчер. Дождись завершения загрузок игры в Steam.
 2. Запусти EternalSpaceSaver.exe. Проверь путь. При необходимости нажми
    «Найти игру» и выбери DOOMEternalx64vk.exe. Язык меняется через RU / EN.
+   Кнопка GitHub открывает репозиторий проекта в браузере по умолчанию.
 3. Выбери 2048 для большей детализации или 1024 для максимальной экономии.
    Чтобы убрать только логотипы, нажми на активный лимит ещё раз,
    затем нажми «Убрать». Сюжетные ролики останутся.

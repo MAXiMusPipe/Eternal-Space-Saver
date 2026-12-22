@@ -8,7 +8,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Reflection;
-[assembly:AssemblyVersion("1.0.0.6")]
+[assembly:AssemblyVersion("1.0.0.7")]
 [assembly:AssemblyProduct("Eternal Space Saver")]
 namespace Eternal {
     sealed partial class Window:Form {
@@ -71,9 +71,10 @@ namespace Eternal {
             MaximizeBox=false;BackColor=bg;ClientSize=new Size(S(792),S(620));
             Box(0,0,792,76,Color.Black);
             Put(new PictureBox{Image=Hud.Resource("logo"),BackColor=Color.Black,SizeMode=PictureBoxSizeMode.Zoom},12,2,65,70);
-            var title=L(78,9,576,35,25,ink,true);
+            var title=L(78,9,500,35,25,ink,true);
             title.Text="ETERNAL SPACE SAVER";title.BackColor=Color.Black;
-            subtitle=L(79,43,580,22,13,muted);subtitle.BackColor=Color.Black;
+            subtitle=L(79,43,499,22,13,muted);subtitle.BackColor=Color.Black;
+            GitHubLink.Add(B,hints,"https://github.com/MAXiMusPipe/Eternal-Space-Saver",()=>ru,Warn);
             lang=B(683,19,85,38,()=>{ru=!ru;RefreshPlan();});lang.Symbol="🌐";
             path=L(24,82,594,36,14,muted);
             browse=B(630,83,138,34,Choose);

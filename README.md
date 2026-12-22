@@ -1,16 +1,16 @@
-![Eternal Space Saver · 1.0 beta.5 · Windows x64 · Steam](docs/header.svg)
+![Eternal Space Saver · 1.0 beta.6 · Windows x64 · Steam](docs/header.svg)
 
 **English** · [Русский](README.ru.md)　|　[Prebuilt EXE](#exe) · [Presets](#modes) · [Restore](#restore) · [Build from Git](#build)
 
 # Eternal Space Saver
 
-[**⬇️ Download ZIP for Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip) · [Release notes](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.5)
+[**⬇️ Download ZIP for Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.6/EternalSpaceSaver-1.0-beta.6-win-x64.zip) · [Release notes](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.6)
 
 Free up disk space while keeping the DOOM Eternal campaign and both expansions. Preview how much space you can save by reducing texture detail. You can also remove the startup logos independently.
 
 *Developed by MAXiMusPipe with AI assistance from OpenAI Codex.*
 
-**1.0 beta.5** supports Steam Build ID `25216728` on Windows x64. The app requires .NET Framework 4.8 or later. Other game builds and storefronts are currently unsupported.
+**1.0 beta.6** supports Steam Build ID `25216728` on Windows x64. The app requires .NET Framework 4.8 or later. Other game builds and storefronts are currently unsupported.
 
 > [!WARNING]
 > **The app modifies game files without keeping backups.** You may see less detail or encounter texture streaming issues. Restoring the originals through Steam may download tens of GB and overwrite other mods.
@@ -22,9 +22,9 @@ Free up disk space while keeping the DOOM Eternal campaign and both expansions. 
 <a id="exe"></a>
 ## 🚀 Run the prebuilt EXE
 
-1. Download [EternalSpaceSaver-1.0-beta.5-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip). The **Source code** archive is for [building the app yourself](#build).
+1. Download [EternalSpaceSaver-1.0-beta.6-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.6/EternalSpaceSaver-1.0-beta.6-win-x64.zip). The **Source code** archive is for [building the app yourself](#build).
 2. Extract the ZIP into its own folder. Close DOOM Eternal and its launcher. Wait for Steam to finish any downloads for the game.
-3. Run `EternalSpaceSaver.exe`. No installation, Python or .NET SDK is required. Use **RU / EN** to switch languages.
+3. Run `EternalSpaceSaver.exe`. No installation, Python or .NET SDK is required. Use **RU / EN** to switch languages. The **GitHub** button opens this repository in your default browser.
 4. Check the path at the top of the window. If detection fails, click **Find game** and select `DOOMEternalx64vk.exe` in the game folder.
 5. Choose a [preset](#modes). The top of the window shows estimated savings. Check the bottom for the temporary free space required **on the drive containing the game**.
 6. Click **Verify** and wait for the SHA-256 checks to pass. Click **Optimize** and confirm. Keep the game closed and avoid updates until processing finishes.
@@ -76,10 +76,10 @@ These measurements come from a staged test before the EXE was released. The app 
 <a id="build"></a>
 ## 🛠️ Build from Git
 
-You need Windows x64, Git, PowerShell 7, .NET SDK 8 or later and .NET Framework 4.8. Run the following commands in PowerShell to build the [release source](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) at tag v1.0.0-beta.5. The main branch may contain newer changes.
+You need Windows x64, Git, PowerShell 7, .NET SDK 8 or later and .NET Framework 4.8. Run the following commands in PowerShell to build the [release source](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.6) at tag v1.0.0-beta.6. The main branch may contain newer changes.
 
 ```powershell
-git -c core.autocrlf=false clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+git -c core.autocrlf=false clone --branch v1.0.0-beta.6 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
 Set-Location .\EternalSpaceSaver
 pwsh -NoProfile -File .\build.ps1
 ```

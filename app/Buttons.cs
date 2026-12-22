@@ -1,8 +1,26 @@
 using System;
+using System.ComponentModel;
+using System.Diagnostics;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
 namespace Eternal {
+    internal static class GitHubLink {
+        internal static void Add(Func<int,int,int,int,Action,ActionButton> button,ToolTip hints,
+                                 string url,Func<bool> russian,Action<string> warn) {
+            var link=button(588,19,85,38,()=>{
+                try {
+                    using var browser=Process.Start(new ProcessStartInfo(url){UseShellExecute=true});
+                } catch(Exception ex) when(ex is Win32Exception || ex is InvalidOperationException) {
+                    warn((russian()?"Не удалось открыть браузер. Открой ссылку вручную.":
+                        "Could not open the browser. Open this link manually.")+Environment.NewLine+url);
+                }
+            });
+            link.Text="GitHub";
+            hints.SetToolTip(link,url);
+        }
+    }
+
     internal sealed class ActionButton:Button {
         public bool Selected,Primary;
         public int Pixels=-1;

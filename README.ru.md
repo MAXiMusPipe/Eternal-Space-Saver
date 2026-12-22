@@ -1,16 +1,16 @@
-![Eternal Space Saver · 1.0 beta.5 · Windows x64 · Steam](docs/header.svg)
+![Eternal Space Saver · 1.0 beta.6 · Windows x64 · Steam](docs/header.svg)
 
 [English](README.md) · **Русский**　|　[Готовый EXE](#exe) · [Выбор режима](#modes) · [Восстановление](#restore) · [Сборка из Git](#build)
 
 # Eternal Space Saver
 
-[**⬇️ Скачать ZIP для Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip) · [Страница выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.5)
+[**⬇️ Скачать ZIP для Windows x64**](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.6/EternalSpaceSaver-1.0-beta.6-win-x64.zip) · [Страница выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/tag/v1.0.0-beta.6)
 
 Освободи место на диске, сохранив кампанию DOOM Eternal и оба дополнения. Утилита показывает, сколько места можно выиграть за счёт детализации текстур. Заставку с логотипами можно убрать отдельно.
 
 *MAXiMusPipe разработал утилиту с помощью ИИ-ассистента OpenAI Codex.*
 
-**1.0 beta.5** поддерживает Steam Build ID `25216728` на Windows x64. Для запуска нужен .NET Framework 4.8 или новее. Другие сборки игры и магазины пока не поддерживаются.
+**1.0 beta.6** поддерживает Steam Build ID `25216728` на Windows x64. Для запуска нужен .NET Framework 4.8 или новее. Другие сборки игры и магазины пока не поддерживаются.
 
 > [!WARNING]
 > **Утилита меняет файлы игры без резервных копий.** Возможны потеря деталей и ошибки подгрузки текстур. Для восстановления Steam может скачать десятки гигабайт и перезаписать другие моды.
@@ -22,9 +22,9 @@
 <a id="exe"></a>
 ## 🚀 Запуск готового EXE
 
-1. Скачай [EternalSpaceSaver-1.0-beta.5-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.5/EternalSpaceSaver-1.0-beta.5-win-x64.zip). Архив **Source code** предназначен для [самостоятельной сборки](#build).
+1. Скачай [EternalSpaceSaver-1.0-beta.6-win-x64.zip](https://github.com/MAXiMusPipe/Eternal-Space-Saver/releases/download/v1.0.0-beta.6/EternalSpaceSaver-1.0-beta.6-win-x64.zip). Архив **Source code** предназначен для [самостоятельной сборки](#build).
 2. Распакуй ZIP в отдельную папку. Закрой DOOM Eternal и лаунчер. Дождись завершения загрузок игры в Steam.
-3. Запусти `EternalSpaceSaver.exe`. Устанавливать программу, Python или .NET SDK не нужно. Язык переключается кнопкой **RU / EN**.
+3. Запусти `EternalSpaceSaver.exe`. Устанавливать программу, Python или .NET SDK не нужно. Язык переключается кнопкой **RU / EN**. Кнопка **GitHub** открывает этот репозиторий в браузере по умолчанию.
 4. Проверь путь вверху окна. Если игра не нашлась, нажми **«Найти игру»** и выбери `DOOMEternalx64vk.exe` в папке игры.
 5. Выбери [режим](#modes). Сверху увидишь прогноз экономии, снизу — сколько свободного места временно понадобится **на диске с игрой**.
 6. Нажми **«Проверить»** и дождись успешной сверки SHA-256. Затем нажми **«Оптимизировать»** и подтверди изменения. До завершения не запускай и не обновляй игру.
@@ -76,10 +76,10 @@
 <a id="build"></a>
 ## 🛠️ Сборка из Git
 
-Понадобятся Windows x64, Git, PowerShell 7, .NET SDK 8 или новее и .NET Framework 4.8. В PowerShell выполни команды ниже. Они скачивают [исходники выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.5) по тегу v1.0.0-beta.5. Ветка main может содержать более свежие изменения.
+Понадобятся Windows x64, Git, PowerShell 7, .NET SDK 8 или новее и .NET Framework 4.8. В PowerShell выполни команды ниже. Они скачивают [исходники выпуска](https://github.com/MAXiMusPipe/Eternal-Space-Saver/tree/v1.0.0-beta.6) по тегу v1.0.0-beta.6. Ветка main может содержать более свежие изменения.
 
 ```powershell
-git -c core.autocrlf=false clone --branch v1.0.0-beta.5 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
+git -c core.autocrlf=false clone --branch v1.0.0-beta.6 https://github.com/MAXiMusPipe/Eternal-Space-Saver.git EternalSpaceSaver
 Set-Location .\EternalSpaceSaver
 pwsh -NoProfile -File .\build.ps1
 ```
